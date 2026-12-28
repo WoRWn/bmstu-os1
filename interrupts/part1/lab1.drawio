@@ -1,0 +1,421 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" pages="4">
+  <diagram name="Страница — 1" id="h2hnBYHqqKWCelgPvm6W">
+    <mxGraphModel dx="1504" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-1" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Начало&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-3" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-4" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Вызов подпрограммы sub_1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-5" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Сохранение ES, DS, AX, DX&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-7" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Поместить 40h в DS&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-9" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;40h - адрес области&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;данных BIOS&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="640" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-10" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-8" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="xBFP_-V9wKkR1ZLfmARi-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="710" as="sourcePoint" />
+            <mxPoint x="660" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-11" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Поместить 00h в ES&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-13" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;00h - адрес таблицы&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;векторов прерываний&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="640" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-14" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-12" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="xBFP_-V9wKkR1ZLfmARi-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="810" as="sourcePoint" />
+            <mxPoint x="660" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Инкремент младшего слова счётчика реального времени по адресу DS:[006Ch]&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="380" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-16" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="685" y="995" />
+            </Array>
+            <mxPoint x="590" y="985" as="sourcePoint" />
+            <mxPoint x="680" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-17" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="995" />
+              <mxPoint x="320" y="1160" />
+              <mxPoint x="485" y="1160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-18" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Младшее слово счётчика реального времени по адресу&amp;nbsp;&lt;br&gt;DS:[006Ch] == 0?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="380" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-19" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xBFP_-V9wKkR1ZLfmARi-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Инкремент старшего слова счётчика реального времени по адресу DS:[006Eh]&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="580" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-21" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="640" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-22" edge="1" parent="1" source="xBFP_-V9wKkR1ZLfmARi-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="xBFP_-V9wKkR1ZLfmARi-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xBFP_-V9wKkR1ZLfmARi-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;A&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="445" y="1190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="0sOqNDRPYn5NpZK3LXjJ" name="Страница — 2">
+    <mxGraphModel dx="1089" dy="548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2VxxouhS_jGmFY7ayql9-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;A&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="480" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pXkq49nSUoZvjG2kixRy-4" edge="1" parent="1" source="piVNfb9bx1-PICI8SKgN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pXkq49nSUoZvjG2kixRy-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="215" />
+              <mxPoint x="395" y="650" />
+              <mxPoint x="520" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="piVNfb9bx1-PICI8SKgN-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt;Старшее слово счётчика реального времени по адресу &lt;br/&gt;DS:[006Eh] == 24?&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="415" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-2" edge="1" parent="1" source="fbsgbI8yUvhCHllad9Iu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OgDXdonqKDGq5a90Hrxn-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pXkq49nSUoZvjG2kixRy-13" edge="1" parent="1" source="fbsgbI8yUvhCHllad9Iu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="303" />
+              <mxPoint x="550" y="630" />
+              <mxPoint x="770" y="630" />
+              <mxPoint x="770" y="650" />
+              <mxPoint x="520" y="650" />
+            </Array>
+            <mxPoint x="520" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbsgbI8yUvhCHllad9Iu-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt;Младшее слово счётчика реального времени по адресу &lt;br/&gt;DS:[006Сh] == 176?&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="600" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="fbsgbI8yUvhCHllad9Iu-2" edge="1" parent="1" source="piVNfb9bx1-PICI8SKgN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="fbsgbI8yUvhCHllad9Iu-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fbsgbI8yUvhCHllad9Iu-3" edge="1" parent="1" source="2VxxouhS_jGmFY7ayql9-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="piVNfb9bx1-PICI8SKgN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fbsgbI8yUvhCHllad9Iu-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="660" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-7" edge="1" parent="1" source="OgDXdonqKDGq5a90Hrxn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OgDXdonqKDGq5a90Hrxn-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Обнуление старшего слова счётчика реального времени по адресу&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(26, 26, 26); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 14px; text-align: start; white-space-collapse: preserve;&quot;&gt;DS:[006Eh]&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="810" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="840" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-8" edge="1" parent="1" source="OgDXdonqKDGq5a90Hrxn-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OgDXdonqKDGq5a90Hrxn-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Обнуление младшего слова счётчика реального времени по адресу&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;white-space-collapse: preserve; color: rgb(26, 26, 26); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 14px; text-align: start;&quot;&gt;DS:[006Сh]&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="810" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-9" edge="1" parent="1" source="OgDXdonqKDGq5a90Hrxn-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OgDXdonqKDGq5a90Hrxn-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Поместить 1 по адресу DS:[0070h]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="810" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="pXkq49nSUoZvjG2kixRy-15" edge="1" parent="1" source="OgDXdonqKDGq5a90Hrxn-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pXkq49nSUoZvjG2kixRy-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="915" y="630" />
+              <mxPoint x="770" y="630" />
+              <mxPoint x="770" y="650" />
+              <mxPoint x="520" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OgDXdonqKDGq5a90Hrxn-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Установление третьего бита в AL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="810" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="OHRIKF5n1lsl8PvKDInN-1" edge="1" parent="1" source="pXkq49nSUoZvjG2kixRy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="C0tOZRtOvlMOYmnfe6YT-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pXkq49nSUoZvjG2kixRy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Сохранение АХ&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="415" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="bcCEf3Pgk35GwodU5AdN-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Б&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="480" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="OHRIKF5n1lsl8PvKDInN-2" edge="1" parent="1" source="C0tOZRtOvlMOYmnfe6YT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="bcCEf3Pgk35GwodU5AdN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C0tOZRtOvlMOYmnfe6YT-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Декремент счётчика реального времени до отключения моторчика дисковода по адресу DS:[0040h]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="415" y="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Yt1aH7N1PXoniOxLVmE5" name="Страница — 3">
+    <mxGraphModel dx="1089" dy="548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0fjSlsfCAyLWpcPYBSF9-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Б&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ibWcU9AhtNR_XNfA3SEw-2" edge="1" parent="1" source="jUJRkkfLP2SjAZ_zwL3Z-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ibWcU9AhtNR_XNfA3SEw-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="55Mqh6ab9aJxCbuphpcO-2" edge="1" parent="1" source="jUJRkkfLP2SjAZ_zwL3Z-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YCQ7ky9blQQYuE0zRztz-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="235" />
+              <mxPoint x="150" y="410" />
+              <mxPoint x="340" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jUJRkkfLP2SjAZ_zwL3Z-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt;Счётчик реального времени до отключения моторчика дисковода по адресу &lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 14px;&quot;&gt;DS:[0040h] == 0?&lt;/span&gt;&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt; &lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="245" x="217.5" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="jUJRkkfLP2SjAZ_zwL3Z-2" edge="1" parent="1" source="0fjSlsfCAyLWpcPYBSF9-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="jUJRkkfLP2SjAZ_zwL3Z-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YCQ7ky9blQQYuE0zRztz-2" edge="1" parent="1" source="ibWcU9AhtNR_XNfA3SEw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wBTbMuYHnlgtUGgF-dzB-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ibWcU9AhtNR_XNfA3SEw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Сброс флага работы моторчика дисковода по адресу DS:[003Fh]&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="460" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ibWcU9AhtNR_XNfA3SEw-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="500" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="55Mqh6ab9aJxCbuphpcO-1" edge="1" parent="1" source="wBTbMuYHnlgtUGgF-dzB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YCQ7ky9blQQYuE0zRztz-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBTbMuYHnlgtUGgF-dzB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Отправить команду 0Ch в порт 3F3h дисковода&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="462.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="3s8T0XuxW4oqv91bj2-B-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;0Ch - команда отключения&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;моторчика дисковода&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="700" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="YCQ7ky9blQQYuE0zRztz-1" edge="1" parent="1" source="wBTbMuYHnlgtUGgF-dzB-1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="3s8T0XuxW4oqv91bj2-B-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="400" as="sourcePoint" />
+            <mxPoint x="740" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YCQ7ky9blQQYuE0zRztz-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Восстановление AX&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="235" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-7" edge="1" parent="1" source="0oZTQBpHAwVHMl_nCepH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="0oZTQBpHAwVHMl_nCepH-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-3" edge="1" parent="1" source="0oZTQBpHAwVHMl_nCepH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G493dMhX4er7z4igVEgl-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 14px; white-space-collapse: preserve;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; color=&quot;#1a1a1a&quot;&gt;Установлен флаг PF по адресу &lt;br&gt;DS:[0314h]?&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="245" x="217.5" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-2" edge="1" parent="1" source="YCQ7ky9blQQYuE0zRztz-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="0oZTQBpHAwVHMl_nCepH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-8" edge="1" parent="1" source="0oZTQBpHAwVHMl_nCepH-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Сохранение FLAGS&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="40" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="0oZTQBpHAwVHMl_nCepH-5" edge="1" parent="1" source="0oZTQBpHAwVHMl_nCepH-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="0oZTQBpHAwVHMl_nCepH-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-5" edge="1" parent="1" source="G493dMhX4er7z4igVEgl-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G493dMhX4er7z4igVEgl-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="760" />
+              <mxPoint x="340" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Косвенный вызов прерывания 1Ch&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="40" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-6" edge="1" parent="1" source="G493dMhX4er7z4igVEgl-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="G493dMhX4er7z4igVEgl-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="760" />
+              <mxPoint x="340" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Вызов прерывания 1Ch&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="470" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-8" edge="1" parent="1" source="G493dMhX4er7z4igVEgl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YcEXfPGSNOhtOMfmkuIZ-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G493dMhX4er7z4igVEgl-4" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Вызов подпрограммы sub_1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="235" y="777" as="geometry" />
+        </mxCell>
+        <mxCell id="YcEXfPGSNOhtOMfmkuIZ-3" edge="1" parent="1" source="YcEXfPGSNOhtOMfmkuIZ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YcEXfPGSNOhtOMfmkuIZ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YcEXfPGSNOhtOMfmkuIZ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Отправить команду 20h в порт 20h" vertex="1">
+          <mxGeometry height="50" width="210" x="235" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="U5iXTjKvtIR7t9emNGiN-2" edge="1" parent="1" source="YcEXfPGSNOhtOMfmkuIZ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U5iXTjKvtIR7t9emNGiN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YcEXfPGSNOhtOMfmkuIZ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Восстановление DX, AX, DS, ES&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="235" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="U5iXTjKvtIR7t9emNGiN-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Конец&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="235" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="OfDUcgrr-HtR4tqKpKQM-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="500" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="tT5K5XtxTuyqYXx1T3wo-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;1Ch - пользовательское&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;прерывание&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="700" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="tT5K5XtxTuyqYXx1T3wo-2" edge="1" parent="1" source="G493dMhX4er7z4igVEgl-2" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="tT5K5XtxTuyqYXx1T3wo-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="565" as="sourcePoint" />
+            <mxPoint x="848" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tT5K5XtxTuyqYXx1T3wo-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;20h - EOI&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="480" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="tT5K5XtxTuyqYXx1T3wo-4" edge="1" parent="1" source="YcEXfPGSNOhtOMfmkuIZ-1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="tT5K5XtxTuyqYXx1T3wo-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="895" as="sourcePoint" />
+            <mxPoint x="738" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="akYQ6IdLj1J1eE8nMNUo" name="Страница — 4">
+    <mxGraphModel dx="1089" dy="548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-7" edge="1" parent="1" source="iXAqGnqR0irbIRWKKUIv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_4Xnf_hs8gv1Z4uHppk--1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iXAqGnqR0irbIRWKKUIv-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Начало&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-6" edge="1" parent="1" source="_4Xnf_hs8gv1Z4uHppk--1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="KW_r2aPWIEnpmfruOKE7-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_4Xnf_hs8gv1Z4uHppk--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Сохранение DS и AX&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-5" edge="1" parent="1" source="KW_r2aPWIEnpmfruOKE7-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="KW_r2aPWIEnpmfruOKE7-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KW_r2aPWIEnpmfruOKE7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Поместить 40h в DS&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="KW_r2aPWIEnpmfruOKE7-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;40h - адрес области&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;данных BIOS&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="760" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="KW_r2aPWIEnpmfruOKE7-3" edge="1" parent="1" source="KW_r2aPWIEnpmfruOKE7-1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="KW_r2aPWIEnpmfruOKE7-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="730" y="260" as="sourcePoint" />
+            <mxPoint x="780" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KW_r2aPWIEnpmfruOKE7-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Поместить младший байт FLAGS в AH&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-3" edge="1" parent="1" source="aDB9lnB97nqADmxsMkA4-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-8" edge="1" parent="1" source="aDB9lnB97nqADmxsMkA4-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aDB9lnB97nqADmxsMkA4-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt;Установлены флаги DF и &lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 14px; color: rgb(26, 26, 26);&quot; face=&quot;Times New Roman&quot;&gt;IOPL по адресу DS:[0314h]? &lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="210" x="500" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-10" edge="1" parent="1" source="U4wck35m5F5l3D-zE8Mf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Сброс IF по адресу DS:[0314h]&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="340" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-12" edge="1" parent="1" source="U4wck35m5F5l3D-zE8Mf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;CLI&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="660" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-4" edge="1" parent="1" source="KW_r2aPWIEnpmfruOKE7-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="aDB9lnB97nqADmxsMkA4-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-16" edge="1" parent="1" source="U4wck35m5F5l3D-zE8Mf-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Поместить AH в младший байт FLAGS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-15" edge="1" parent="1" source="U4wck35m5F5l3D-zE8Mf-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="U4wck35m5F5l3D-zE8Mf-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Восстановить AX и DS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="U4wck35m5F5l3D-zE8Mf-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Конец&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="500" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="W8urmUGtJOh3UQ_5W_F2-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Да&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="710" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
